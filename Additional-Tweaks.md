@@ -1,4 +1,3 @@
-#Additional Tweaks
 Manual tweaks not included in the automated scripts.
 
 ##Fix GTK2 Dark Theme
