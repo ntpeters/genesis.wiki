@@ -43,7 +43,11 @@ TODO
 TODO
 
 ##Google Chrome Tweaks
-TODO
+TODO: Add flags tweaks
+
+###Omnibox Redirects to Google
+1.    Settings => Manage Search Engines
+2.    Add new search engine with definition: `https://www.google.com/search?q=%s`
 
 ## Bluetooth Headset Support
 1.    Install: `pulseaudio-module-bluetooth`
