@@ -44,3 +44,33 @@ TODO
 
 ##Google Chrome Tweaks
 TODO
+
+## Bluetooth Headset Support
+1.    Install: `pulseaudio-module-bluetooth`
+
+2.    Update/create `/etc/bluetooth/audio.conf`:
+```
+[General]
+Enable=Source,Sink,Headset,Gateway,Control,Media
+Disable=Socket
+HFP=fals
+[A2DP]
+SBCSources=1
+MPEG12Sources=0
+```
+
+3.    Pair bluetooth device with computer.
+
+4.    Ensure the Avahi Daemon is running:
+`systemctl start avahi-daemon`
+
+5.    Restart bluetooth service to reconnect to Avahi:
+`systemctl restart bluetooth`
+
+6.    Reconnect bluetooth device to computer.
+
+7.    Find bluetooth device (note the device index for the next step):
+`pactl list cards short`
+
+8.    Enable A2DP profile:
+`pactl set-card-profile <device_index> a2dp_sink`
