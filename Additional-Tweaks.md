@@ -74,3 +74,5 @@ MPEG12Sources=0
 
 8.    Enable A2DP profile:
 `pactl set-card-profile <device_index> a2dp_sink`
+
+9.    Select bluetooth device as sound output device.
