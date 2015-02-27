@@ -6,7 +6,7 @@ Copy the `gtk-2.0` folder from the desired theme to your current theme folder:
 mv /usr/local/share/themes/$CUR_THEME/gtk-2.0 /usr/local/share/themes/$CUR_THEME/gtk-2.0_backup
 cp -r /usr/local/share/themes/$SEL_THEME/gtk-2.0 /usr/local/share/themes/$CUR_THEME
 ```
-Where `CUR_THEME` is the current them in use, and `SEL_THEME` is your selected theme to use for GTK2.
+Where `CUR_THEME` is the current theme in use, and `SEL_THEME` is your selected theme to use for GTK2.
 
 ###GTK2 Dark Themes
 
