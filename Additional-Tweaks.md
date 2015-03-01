@@ -18,6 +18,10 @@ Where `CUR_THEME` is the current theme in use, and `SEL_THEME` is your selected 
 
 [OMG_Suite](http://nale12.deviantart.com/art/OMG-Suite-288398137?q=gallery%3Anale12%2F34824214&qo=9)
 
+##Disable Gnome Animations
+Open `dconf` (Desktop Configuration Editor).
+Disable key: `desktop.gnome.interface.enable_animations`
+
 ##Fix Lid Close Suspend
 In `/etc/systemd/logind.conf` uncomment/add the following line:
 `HandleLidSwitch=suspend`
