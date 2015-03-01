@@ -54,6 +54,11 @@ export PATH=<android-studio-path>/bin:$PATH
 ~/.local/share/applications/jetbrains-android-studio.desktop
 ```
 5.    Prepend `bash -i` to the `Exec` line
+6.    Make the desktop entry executable:
+```
+chmod +x jetbrains-idea.desktop
+chmod +x jetbrains-android-studio.desktop
+```
 6.    (Optional) On the `Icon` line, replace the page with `idea` or `androidstudio`
                  to use the current themes icon instead. 
 
