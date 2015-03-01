@@ -37,7 +37,25 @@ Script Contents:
 **Issues:** Currently causes `gnome-shell` to crash. Unsure of the cause.
 
 ##Fix Launcher Shortcuts (IntelliJ/Android Studio)
-TODO
+1.    Install Oracle JDK
+2.    Set environment variables (also set in `.bashrc`, regardless of default shell):
+```
+export JRE_HOME=/usr/java/latest/jre
+export JDK_HOME=/usr/java/latest
+export JAVA_HOME=/usr/java/latest
+export PATH=$JAVA_HOME/bin:$PATH
+export PATH=<intellij-path>/bin:$PATH
+export PATH=<android-studio-path>/bin:$PATH
+```
+3.    Run IntelliJ/Android Studio => Configure => Create Desktop Entry (current user)
+4.    Open the desktop entry file:
+```
+~/.local/share/applications/jetbrains-idea.desktop
+~/.local/share/applications/jetbrains-android-studio.desktop
+```
+5.    Prepend `bash -i` to the `Exec` line
+6.    (Optional) On the `Icon` line, replace the page with `idea` or `androidstudio`
+                 to use the current themes icon instead. 
 
 ##Gnome Tweaks
 TODO
