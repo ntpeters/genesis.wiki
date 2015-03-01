@@ -62,11 +62,42 @@ chmod +x jetbrains-android-studio.desktop
 6.    (Optional) On the `Icon` line, replace the page with `idea` or `androidstudio`
                  to use the current themes icon instead. 
 
-##Gnome Tweaks
-TODO
-
 ##Google Chrome Tweaks
-TODO: Add flags tweaks
+Various performance and experience tweaks for Google Chrome
+
+###Flags
+Open `chrome://flags` in Chrome, and modify the following settings:
+```
+Enable fast tab/window close = Enabled
+Smooth Scrolling = Enabled
+Overlay Scrollbars = Enabled
+Enable SPDY/4 = Enabled
+Enable Encrypted Media Extensions = Enabled
+Enable Download Resumption = Enabled
+Enable the stale-while-revalidate cache directive = Enabled
+LCD text antialiasing = Enabled
+Maximum tiles for interest area = 512
+Enable TCP Fast Open = Enabled
+Enable the new avatar menu = Enabled
+Enable Google profile name and icon = Enabled
+Enable out of process PDF = Enabled
+Enable tab audio muting UI control = Enabled
+Enable Plugin Power Save = Enabled
+```
+
+###Extensions
+This is a list of only extensions that help improve Chrome performance:
+```
+Adblock Plus - Blocks unnecessary adds on websites.
+FlashControl - Blocks all Flash content on a webpage. Elements can be re-activated upon click.
+The Great Suspender - Suspends unused tabs in the background to free resources. 
+```
+
+###Launcher Parameters
+Parameters to pass to Chrome when launched:
+```
+--process-per-site - Combines multiple loaded pages from the same website under a single thread.
+```
 
 ###Omnibox Redirects to Google
 1.    Settings => Manage Search Engines
