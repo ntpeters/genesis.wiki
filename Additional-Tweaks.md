@@ -20,7 +20,7 @@ Where `CUR_THEME` is the current theme in use, and `SEL_THEME` is your selected 
 
 ##Disable Gnome Animations
 Open `dconf` (Desktop Configuration Editor).
-Disable key: `desktop.gnome.interface.enable_animations`
+Set the following key to false: `org.gnome.desktop.interface enable-animations
 
 ##Fix Lid Close Suspend
 In `/etc/systemd/logind.conf` uncomment/add the following line:
