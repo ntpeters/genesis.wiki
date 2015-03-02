@@ -18,9 +18,17 @@ Where `CUR_THEME` is the current theme in use, and `SEL_THEME` is your selected 
 
 [OMG_Suite](http://nale12.deviantart.com/art/OMG-Suite-288398137?q=gallery%3Anale12%2F34824214&qo=9)
 
-##Disable Gnome Animations
+##Gnome Tweaks
+Tweaks for the Gnome Shell
+
+###Disable Gnome Animations
 Open `dconf` (Desktop Configuration Editor).
 Set the following key to false: `org.gnome.desktop.interface enable-animations
+
+###Show Application on All Workspaces
+1.    Install the [Auto move windows](https://extensions.gnome.org/extension/16/auto-move-windows/) shell extension
+2.    Open `dconf` editor and navigate to schema: `org.gnome.shell.extensions.auto-move-windows`
+3.    Add to the key `application-list`: `<path-to-app-desktopfile>:0` (where "path-to-app-desktopfile" is the path to the menu entry `.desktop` file for the desired application)
 
 ##Fix Lid Close Suspend
 In `/etc/systemd/logind.conf` uncomment/add the following line:
