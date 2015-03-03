@@ -30,6 +30,10 @@ Set the following key to false: `org.gnome.desktop.interface enable-animations
 2.    Open `dconf` editor and navigate to schema: `org.gnome.shell.extensions.auto-move-windows`
 3.    Add to the key `application-list`: `<path-to-app-desktopfile>:0` (where "path-to-app-desktopfile" is the path to the menu entry `.desktop` file for the desired application)
 
+**OR**
+
+`wmctrl -r <app-window> -t -1`
+
 ##Fix Lid Close Suspend
 In `/etc/systemd/logind.conf` uncomment/add the following line:
 `HandleLidSwitch=suspend`
