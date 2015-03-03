@@ -119,6 +119,9 @@ Parameters to pass to Chrome when launched:
 1.    Settings => Manage Search Engines
 2.    Add new search engine with definition: `https://www.google.com/search?q=%s`
 
+###Unable to Update Chrome (No PGP Key Installed)
+`sudo rpm --import https://dl-ssl.google.com/linux/linux_signing_key.pub`
+
 ## Bluetooth Headset Support
 1.    Install: `pulseaudio-module-bluetooth`
 
