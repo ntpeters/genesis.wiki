@@ -13,6 +13,8 @@ GTK_THEME=Adwaita gedit
 This will only reset the `GTK_THEME` in for this instance, not globally.  As such, this approach can
 be taken to set different themes for applications that may not play well with your default theme.
 
+Source: [Running GTK+ Applications | Different Themes Per App](http://worldofgnome.org/running-gtk-applications-different-themes-per-app/)
+
 ###Fix GTK2 Dark Theme
 Copy the `gtk-2.0` folder from the desired theme to your current theme folder:
 ```
