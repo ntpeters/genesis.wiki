@@ -1,6 +1,19 @@
 Manual tweaks not included in the automated scripts.
 
-##Fix GTK2 Dark Theme
+##GTK Theme Tweaks
+Tweaks for theming GTK.
+
+###Per-Application GTK Themes
+Execute an application by prepending the command with setting the `GTK_THEME` environment variable.
+
+For example, to change the theme only for this instance of `gedit`:
+```
+GTK_THEME=Adwaita gedit
+```
+This will only reset the `GTK_THEME` in for this instance, not globally.  As such, this approach can
+be taken to set different themes for applications that may not play well with your default theme.
+
+###Fix GTK2 Dark Theme
 Copy the `gtk-2.0` folder from the desired theme to your current theme folder:
 ```
 mv /usr/local/share/themes/$CUR_THEME/gtk-2.0 /usr/local/share/themes/$CUR_THEME/gtk-2.0_backup
